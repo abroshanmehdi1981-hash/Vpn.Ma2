@@ -1,0 +1,9 @@
+# همراه اول
+vless://71b99a7d-b760-4a9f-9671-a9ad81140f7a@ArmibtS.savfasf.iR:14422?encryption=none&security=none&type=xhttp&headerType=none&path=%2FAzoler&host=myket.ir&mode=auto#MCI%20-%20Turkey%20XHTTP
+vless://71b99a7d-b760-4a9f-9671-a9ad81140f7a@ArmibtS.savfasf.iR:14424?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&host=www.filimo.com&sni=aparat.com&fp=chrome&pbk=AL1EwP4uE0EfwZ_O-MV9F25LRdKqfExcg0ToDtIbjE8&sid=5d03d840d7b02034#MCI%20-%20Germany%20Reality
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEWHUwMURRc1l3NVRteHpLbHhCaWgxMVF5UHp2X0FBcw==@ArmibtS.savfasf.iR:14427#MCI%20-%20Finland%20Shadowsocks
+
+# ایرانسل
+vless://71b99a7d-b760-4a9f-9671-a9ad81140f7a@ArmibtS.savfasf.iR:14422?encryption=none&security=none&type=xhttp&headerType=none&path=%2FAzoler&host=myket.ir&mode=auto#Irancell%20-%20Turkey%20XHTTP
+vless://71b99a7d-b760-4a9f-9671-a9ad81140f7a@ArmibtS.savfasf.iR:14424?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&host=www.filimo.com&sni=aparat.com&fp=chrome&pbk=AL1EwP4uE0EfwZ_O-MV9F25LRdKqfExcg0ToDtIbjE8&sid=5d03d840d7b02034#Irancell%20-%20Germany%20Reality
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEWHUwMURRc1l3NVRteHpLbHhCaWgxMVF5UHp2X0FBcw==@ArmibtS.savfasf.iR:14427#Irancell%20-%20Finland%20Shadowsocks
